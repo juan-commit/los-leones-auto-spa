@@ -211,7 +211,7 @@ h3 { letter-spacing: -.012em; }
 .brand-mark {object-fit:contain;}
 .catalog-grid .card img {width:100%;height:clamp(200px,32vw,330px);object-fit:contain;background:#101922;}
 
-.hero {background-image: linear-gradient(90deg,#08121bef 5%,#08121bd9 45%,#08121b76),url("./assets/vehiculo.jpg");background-position:center,center 61%;background-size:cover;}
+.hero {background-image: linear-gradient(90deg,#08121bef 5%,#08121bd9 45%,#08121b76),url("./portada-auto-spa.webp");background-position:center,center 61%;background-size:cover;}
 .brand-mark {object-fit:contain;}
 .catalog-grid .card img {width:100%;height:clamp(200px,32vw,330px);object-fit:contain;background:#101922;}
  
@@ -228,7 +228,7 @@ h3 { letter-spacing: -.012em; }
 }
 .hero {
   background-image: linear-gradient(90deg, #0b1723ed 5%, #0b172399 46%, #0b172326 75%, #17151222 100%),
-    url("./assets/vehiculo.jpg");
+    url("./portada-auto-spa.webp");
 }
 .hero h1, .cafe-section h2, .anniversary-section h2 {
   font-family: Georgia, serif;
