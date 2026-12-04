@@ -64,7 +64,7 @@
   --muted: #c4d1de;
 }
 h1, h2, h3 {
-  font-family: Bahnschrift, "Segoe UI", system-ui, sans-serif;
+  font-family: inherit;
   font-weight: 700;
 }
 h2 { letter-spacing: -.027em; }
@@ -206,15 +206,6 @@ h3 { letter-spacing: -.012em; }
   .header-contact .wa-cta span { display: none; }
 }
 
-.hero {background-image: linear-gradient(90deg,#08121bef 5%,#08121bd9 45%,#08121b76),url("./portada-auto-spa.webp");
-  background-position: center, right center;background-position:center,center 61%;background-size:cover;}
-.brand-mark {object-fit:contain;}
-.catalog-grid .card img {width:100%;height:clamp(200px,32vw,330px);object-fit:contain;background:#101922;}
-
-.hero {background-image: linear-gradient(90deg,#08121bef 5%,#08121bd9 45%,#08121b76),url("./portada-auto-spa.webp");background-position:center,center 61%;background-size:cover;}
-.brand-mark {object-fit:contain;}
-.catalog-grid .card img {width:100%;height:clamp(200px,32vw,330px);object-fit:contain;background:#101922;}
- 
 :root {
   --yellow: #f3c780;
   --cream: #fff2dd;
@@ -229,6 +220,7 @@ h3 { letter-spacing: -.012em; }
 .hero {
   background-image: linear-gradient(90deg, #0b1723ed 5%, #0b172399 46%, #0b172326 75%, #17151222 100%),
     url("./portada-auto-spa.webp");
+  background-position: center, right center;
 }
 .hero h1, .cafe-section h2, .anniversary-section h2 {
   font-family: Georgia, serif;
@@ -289,4 +281,155 @@ h3 { letter-spacing: -.012em; }
 }
 @media (max-width: 700px) {
   .hero { background-image: linear-gradient(90deg, #0a1522e8, #0a15227a), url('./portada-auto-spa.webp'); background-position: center, 83% center; }
+}
+
+/* Los Leones · composición de la landing */
+:root {
+  --bg: #0e151d;
+  --panel: #162331;
+  --line: #314253;
+  --blue: #65d2f3;
+  --yellow: #edc281;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+.leones-landing {
+  --screen: calc(100svh - var(--header-height, 110px));
+  --section-space: clamp(2.75rem, 6vw, 5rem);
+}
+.leones-landing h1, .leones-landing h2 {
+  font-family: Georgia, serif;
+  font-weight: 600;
+  text-wrap: balance;
+}
+.leones-landing h2 { letter-spacing: -.035em; }
+.leones-landing .hero,
+.leones-landing .section {
+  display: grid;
+  align-items: center;
+  min-block-size: var(--screen);
+}
+.leones-landing .section {
+  min-block-size: 100svh;
+  padding-block: var(--section-space);
+  border-top: 1px solid var(--line);
+}
+.leones-landing .hero-inner { padding-block: clamp(2rem, 5vw, 4rem); }
+.leones-landing .hero h1 { max-width: 11ch; }
+.leones-landing .hero { background-position: center, 75% center; }
+.leones-landing .cafe-section { background: var(--cream); }
+.cafe-section .eyebrow { color: #72502e; }
+.cafe-cta { background: #39251e; color: var(--cream); }
+.leones-landing .service-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+}
+.service-grid .card > a {
+  position: relative;
+  display: block;
+  aspect-ratio: 1 / 1.05;
+  width: 100%;
+  min-width: 0;
+  background: #101923;
+  overflow: hidden;
+}
+.service-grid .card > a > img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+.service-grid .card > div { align-items: center; text-align: center; }
+.service-grid .card p { margin-bottom: 0; }
+.product-feature {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 6vw, 5rem);
+}
+.product-photo {
+  position: relative;
+  display: block;
+  aspect-ratio: 5 / 4;
+  background: #111c28;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  overflow: hidden;
+}
+.product-photo img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+.product-feature p { color: var(--muted); }
+.leones-landing .location { padding-block: 0; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .leones-landing .card { transition: transform 200ms ease, border-color 200ms ease; }
+  .leones-landing .card:hover { transform: translateY(-4px); border-color: var(--yellow); }
+}
+@media (max-width: 950px) {
+  .leones-landing .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .leones-landing .hero {
+    background-image: linear-gradient(90deg, #0a1522f5, #0a152296), url("./portada-auto-spa.webp");
+    background-position: center, 72% center;
+  }
+  .product-feature { grid-template-columns: minmax(0, 1fr); }
+  .product-feature > div { grid-row: 1; }
+  .product-photo { aspect-ratio: 4 / 3; }
+}
+@media (max-width: 540px) {
+  .leones-landing .service-grid { grid-template-columns: minmax(0, 1fr); }
+  .service-grid .card > a { aspect-ratio: 5 / 4; }
+}
+
+/* Carrusel de portada y entrada de títulos */
+.leones-landing .hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #0e151d;
+}
+.hero-slides, .hero::after, .hero-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.hero-slides { z-index: -2; overflow: hidden; }
+.hero::after {
+  content: "";
+  z-index: -1;
+  background: linear-gradient(90deg, #08131deb, #08131db3 39%, #08131d15 82%),
+    linear-gradient(0deg, #08131d5e, transparent 42%);
+  pointer-events: none;
+}
+.hero-slide {
+  object-fit: cover;
+  object-position: 76% center;
+  opacity: 0;
+  transition: opacity 1.3s ease;
+}
+.hero-slide:not([src]) { visibility: hidden; }
+.hero-slide.is-current { z-index: 2; opacity: 1; }
+.hero-slide.is-outgoing { z-index: 1; opacity: 1; }
+.hero .hero-line { display: block; overflow: hidden; color: inherit; padding-bottom: .13em; margin-bottom: -.11em; }
+.hero .hero-line span { display: inline-block; color: inherit; }
+.hero .hero-line-accent { color: var(--yellow); }
+.hero-motion {
+  position: absolute;
+  inset: auto max(14px, calc((100% - 1160px) / 2)) 14px auto;
+  width: 44px;
+  padding: 0;
+  color: var(--cream);
+  background: #0b1723d9;
+  border-color: #edc28178;
+}
+.hero-motion:hover { border-color: var(--yellow); }
+@media (max-width: 700px) {
+  .hero::after { background: linear-gradient(90deg, #08131dec, #08131d90 75%), linear-gradient(0deg, #08131d80, transparent 44%); }
+  .hero-slide { object-position: 74% center; }
+  .leones-landing .hero-inner { padding-bottom: 3.75rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-slide { transition: none; }
 }

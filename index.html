@@ -4,18 +4,23 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Autolavado y cafetería en Masaya. Solicitá una cita en esta demo.">
 <title>Los Leones Auto Spa · Autolavado y cafetería</title>
-<link rel="stylesheet" href="./style.css?v=leones-portada-final">
-<header class="site-header"><nav class="wrap site-nav" aria-label="Navegación principal"><a class="site-brand" href="./index.html" aria-label="Los Leones Auto Spa, inicio"><img class="brand-mark" src="./logo-transparente.webp" alt="Los Leones Auto Spa" width="96" height="96"></a><div class="nav-links"><a href="#servicios">Servicios</a><a href="#cafeteria">Cafetería</a><a href="#productos">Productos</a><a href="#ubicacion">Ubicación</a><a href="#reservas">Reservas</a></div><div class="header-contact" role="group" aria-label="Canales de contacto">
+<link rel="stylesheet" href="./style.css?v=leones-local-3">
+<header class="site-header"><nav class="wrap site-nav" aria-label="Navegación principal"><a class="site-brand" href="./index.html" aria-label="Los Leones Auto Spa, inicio"><img class="brand-mark" src="./logo-transparente.webp" alt="Los Leones Auto Spa" width="96" height="96"></a><div class="nav-links"><a href="#aniversario">Aniversario</a><a href="#cafeteria">Cafetería</a><a href="#servicios">Servicios</a><a href="#productos">Productos</a><a href="#reservas">Reservas</a><a href="#ubicacion">Ubicación</a></div><div class="header-contact" role="group" aria-label="Canales de contacto">
 <a class="header-social" data-social="facebook" hidden aria-label="Facebook" target="_blank" rel="noopener"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 21v-8h2.7l.4-3H14V8.1c0-.9.3-1.5 1.6-1.5h1.7V4a22 22 0 0 0-2.5-.2c-2.5 0-4.2 1.5-4.2 4.3V10H8v3h2.6v8z"/></svg></a>
 <a class="header-social" data-social="instagram" hidden aria-label="Instagram" target="_blank" rel="noopener"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.9" r="1" fill="currentColor"/></svg></a>
 <a class="header-social" data-social="tiktok" hidden aria-label="TikTok" target="_blank" rel="noopener"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 3h3c.3 2.5 1.7 4 4 4.4v3a8 8 0 0 1-4-1.4v6.5a5.5 5.5 0 1 1-5.5-5.5h.5v3h-.5a2.5 2.5 0 1 0 2.5 2.5z"/></svg></a>
 <a class="wa-cta button" aria-label="WhatsApp" href="https://wa.me/50585527734" target="_blank" rel="noopener"><img class="wa-icon" src="./assets/whatsapp.svg" alt="" width="20" height="20"><span>WhatsApp</span></a>
 </div></nav></header>
-<main>
-<section class="hero">
+<main class="leones-landing">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-slides" aria-hidden="true">
+    <img class="hero-slide is-current" src="./portada-auto-spa.webp" alt="" fetchpriority="high">
+    <img class="hero-slide" data-src="./assets/hero-lavado.webp" alt="">
+    <img class="hero-slide" data-src="./assets/hero-cafeteria.webp" alt="">
+  </div>
   <div class="wrap hero-inner">
     <p class="eyebrow">Masaya, Nicaragua</p>
-    <h1>Auto spa <span>y cafetería</span></h1>
+    <h1 id="hero-title"><span class="hero-line"><span>Auto spa</span></span> <span class="hero-line hero-line-accent"><span>y cafetería</span></span></h1>
     <p>Lavado y encerado para tu vehículo. Disfrutá algo de la cafetería mientras esperás.</p>
     <a class="hero-hours" href="#ubicacion"><strong>Abierto todos los días</strong><span>9:00 a. m. a 8:00 p. m.</span></a>
     <div class="actions">
@@ -23,30 +28,44 @@
       <a class="outline" href="#cafeteria">Conocé la cafetería</a>
     </div>
   </div>
+  <button class="hero-motion" type="button" aria-label="Pausar carrusel de portada" hidden>Ⅱ</button>
 </section>
-<section id="cafeteria" class="section cafe-section">
-  <div class="wrap cafe-layout">
-    <div>
-      <h2>Una pausa en la cafetería</h2>
-      <p>Disfrutá unos tostones con queso mientras lavamos tu vehículo.</p>
-      <p class="cafe-price"><strong>C$100</strong> en la publicación del negocio. Consultá el menú y los precios vigentes.</p>
-    </div>
-    <img src="./assets/cafeteria.png" alt="Tostones con queso y ensalada de tomate y cebolla" width="693" height="920" loading="lazy">
-  </div>
-</section>
-<section id="servicios" class="section"><div class="wrap"><h2>Cuidado automotriz y limpieza a domicilio</h2><div class="grid catalog-grid"><article class="card"><a href="./assets/lavado.png" target="_blank" rel="noopener" aria-label="Ver imagen completa de Lavado exterior e interior"><img src="./assets/lavado.png" alt="Lavado exterior e interior" loading="lazy"></a><div><h3>Lavado exterior e interior</h3><p>Lavado y encerado anunciados. Consultá por el servicio para tu auto o moto.</p></div></article><article class="card"><a href="./assets/vehiculo.jpg" target="_blank" rel="noopener" aria-label="Ver imagen completa de Antes y después"><img src="./assets/vehiculo.jpg" alt="Antes y después" loading="lazy"></a><div><h3>Antes y después</h3><p>Muestra de acabado exterior compartida por Los Leones. Consultá el alcance para tu vehículo.</p></div></article><article class="card"><a href="./assets/domicilio.jpg" target="_blank" rel="noopener" aria-label="Ver imagen completa de Lavado profundo de muebles"><img src="./assets/domicilio.jpg" alt="Lavado profundo de muebles" loading="lazy"></a><div><h3>Lavado profundo de muebles</h3><p>Servicio a domicilio anunciado en Masaya, Granada y Los Pueblos. Consultá cobertura por WhatsApp.</p></div></article><article class="card"><a href="./assets/colchones.jpg" target="_blank" rel="noopener" aria-label="Ver imagen completa de Limpieza de colchones"><img src="./assets/colchones.jpg" alt="Limpieza de colchones" loading="lazy"></a><div><h3>Limpieza de colchones</h3><p>Limpieza profunda y entrega anunciadas. Consultá disponibilidad por WhatsApp.</p></div></article></div></div></section><section id="productos" class="section"><div class="wrap"><h2>Productos para el cuidado de tu vehículo</h2><div class="grid catalog-grid"><article class="card"><a href="./assets/producto.jpg" target="_blank" rel="noopener" aria-label="Ver imagen completa de Meguiar’s Hybrid Ceramic Wash & Wax"><img src="./assets/producto.jpg" alt="Meguiar’s Hybrid Ceramic Wash & Wax" loading="lazy"></a><div><h3>Meguiar’s Hybrid Ceramic Wash & Wax</h3><p>Producto mostrado en material del negocio. Consultá disponibilidad y condiciones de venta.</p></div></article></div></div></section><section id="combos" class="section alternate"><div class="wrap"><h2>Opciones de atención en el auto spa</h2><p>Consultá el precio y la disponibilidad del servicio en el local.</p><div id="comparacion" class="grid combo-grid"></div></div></section>
-<section id="reservas" class="section alternate"><div class="wrap reservation"><div><p class="eyebrow">Reservas</p><h2 class="icon-heading"><span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 5h2m4 0h2"/></svg></span><span>Solicitá una cita para tu vehículo</span></h2><p>Elegí el servicio y el horario. Para probar la demo, usá datos de ejemplo. La reserva se guarda en este navegador.</p></div><form id="reserva" class="booking-card"><div class="form-grid"><label>Nombre ficticio<input name="name" maxlength="80" placeholder="Ej. Ana Demo" required></label><label>Placa ficticia<input name="plate" maxlength="16" placeholder="Ej. DEMO-001" required></label></div><label>WhatsApp ficticio (opcional)<input name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="24" placeholder="Ej. +505 8000 0000"></label><label for="reserva-servicio">Servicio</label><select id="reserva-servicio" name="service" required></select><div class="form-grid"><label>Fecha preferida<input name="date" type="date" required></label><label>Hora preferida<input name="time" type="time" required></label></div><button>Solicitar reserva</button><p id="reserva-estado" role="status"></p></form></div></section><section id="ubicacion" class="wrap section location"><div class="location-info"><p class="eyebrow">Visitanos</p><h2>Horario y ubicación en Masaya</h2><p>Panadería Corazón de Oro, 75 varas al norte, Masaya.</p><p><strong>Lunes a domingo</strong> · 9:00 a. m. a 8:00 p. m.</p><a class="outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=Los+Leones+Auto+Spa,+Panadería+Corazón+de+Oro,+Masaya,+Nicaragua" target="_blank" rel="noopener">Cómo llegar</a></div><iframe class="location-map" title="Google Maps · Los Leones Auto Spa" loading="lazy" src="https://maps.google.com/maps?q=Los+Leones+Auto+Spa,+Panadería+Corazón+de+Oro,+Masaya,+Nicaragua&amp;z=17&amp;output=embed" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></section>
-<section id="aniversario" class="section anniversary-section">
+<section id="aniversario" class="section anniversary-section" aria-labelledby="aniversario-title">
   <div class="wrap anniversary-layout">
     <div>
-      <h2>Primer aniversario de Los Leones</h2>
-      <p>El 28 de abril de 2026, Los Leones anunció la celebración de su primer año con DJ en vivo, sorpresas y boquitas.</p>
+      <p class="eyebrow">Promoción del aniversario</p><h2 id="aniversario-title">Primer aniversario de Los Leones</h2>
+      <p>Así anunció Los Leones su primer aniversario el 28 de abril de 2026.</p>
     </div>
     <a href="./assets/aniversario.jpg" target="_blank" rel="noopener" aria-label="Abrir el afiche completo del primer aniversario">
       <img src="./assets/aniversario.jpg" alt="Afiche del primer aniversario de Los Leones Auto Spa, 28 de abril de 2026" width="1254" height="1254" loading="lazy">
     </a>
   </div>
 </section>
+<section id="cafeteria" class="section cafe-section" aria-labelledby="cafe-title">
+  <div class="wrap cafe-layout">
+    <div>
+      <p class="eyebrow">Destacado de la cafetería</p><h2 id="cafe-title">Tostones con queso mientras esperás</h2>
+      <p>Hacé una pausa en la cafetería mientras lavamos tu vehículo.</p>
+      <p class="cafe-price"><strong>C$100</strong> en la publicación del negocio. Consultá el menú y el precio vigente.</p><a class="button cafe-cta" href="https://wa.me/50585527734?text=Hola%2C%20quisiera%20consultar%20el%20men%C3%BA%20y%20el%20precio%20de%20los%20tostones%20con%20queso." target="_blank" rel="noopener">Consultar menú por WhatsApp</a>
+    </div>
+    <img src="./assets/cafeteria.png" alt="Tostones con queso y ensalada de tomate y cebolla" width="693" height="920" loading="lazy">
+  </div>
+</section>
+<section id="servicios" class="section"><div class="wrap"><h2>Cuidado automotriz y limpieza a domicilio</h2><div class="grid catalog-grid service-grid"><article class="card"><a href="./assets/lavado.png" target="_blank" rel="noopener" aria-label="Ver imagen completa de Lavado exterior e interior"><img src="./assets/lavado.png" alt="Lavado exterior e interior" loading="lazy"></a><div><h3>Lavado exterior e interior</h3><p>Lavado y encerado anunciados. Consultá por el servicio para tu auto o moto.</p></div></article><article class="card"><a href="./assets/vehiculo.jpg" target="_blank" rel="noopener" aria-label="Ver imagen completa de Antes y después"><img src="./assets/vehiculo.jpg" alt="Antes y después" loading="lazy"></a><div><h3>Antes y después</h3><p>Muestra de acabado exterior compartida por Los Leones. Consultá el alcance para tu vehículo.</p></div></article><article class="card"><a href="./assets/domicilio.jpg" target="_blank" rel="noopener" aria-label="Ver imagen completa de Lavado profundo de muebles"><img src="./assets/domicilio.jpg" alt="Lavado profundo de muebles" loading="lazy"></a><div><h3>Lavado profundo de muebles</h3><p>Servicio a domicilio anunciado en Masaya, Granada y Los Pueblos. Consultá cobertura por WhatsApp.</p></div></article><article class="card"><a href="./assets/colchones.jpg" target="_blank" rel="noopener" aria-label="Ver imagen completa de Limpieza de colchones"><img src="./assets/colchones.jpg?v=leones-local-3" alt="Limpieza de colchones" loading="lazy"></a><div><h3>Limpieza de colchones</h3><p>Limpieza profunda y entrega anunciadas. Consultá disponibilidad por WhatsApp.</p></div></article></div></div></section><section id="productos" class="section product-section" aria-labelledby="producto-title">
+  <div class="wrap product-feature">
+    <a class="product-photo" href="./assets/producto.jpg" target="_blank" rel="noopener" aria-label="Ver la publicación completa de Meguiar’s">
+      <img src="./assets/producto.jpg" alt="Meguiar’s Hybrid Ceramic Wash & Wax en una publicación de Los Leones" loading="lazy">
+    </a>
+    <div>
+      <h2 id="producto-title">Productos para el cuidado de tu vehículo</h2>
+      <h3>Meguiar’s Hybrid Ceramic Wash &amp; Wax</h3>
+      <p>Consultá disponibilidad y condiciones de venta por WhatsApp.</p>
+      <a class="button" href="https://wa.me/50585527734?text=Hola%2C%20quisiera%20consultar%20la%20disponibilidad%20de%20Meguiars%20Hybrid%20Ceramic%20Wash%20%26%20Wax." target="_blank" rel="noopener">Consultar producto</a>
+    </div>
+  </div>
+</section>
+<section id="combos" class="section alternate"><div class="wrap"><h2>Opciones de atención en el auto spa</h2><p>Consultá el precio y la disponibilidad del servicio en el local.</p><div id="comparacion" class="grid combo-grid"></div></div></section>
+<section id="reservas" class="section alternate"><div class="wrap reservation"><div><p class="eyebrow">Reservas</p><h2>Solicitá una cita para tu vehículo</h2><p>Elegí el servicio y el horario. Para probar la demo, usá datos de ejemplo. La reserva se guarda en este navegador.</p></div><form id="reserva" class="booking-card"><div class="form-grid"><label>Nombre ficticio<input name="name" maxlength="80" placeholder="Ej. Ana Demo" required></label><label>Placa ficticia<input name="plate" maxlength="16" placeholder="Ej. DEMO-001" required></label></div><label>WhatsApp ficticio (opcional)<input name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="24" placeholder="Ej. +505 8000 0000"></label><label for="reserva-servicio">Servicio</label><select id="reserva-servicio" name="service" required></select><div class="form-grid"><label>Fecha preferida<input name="date" type="date" required></label><label>Hora preferida<input name="time" type="time" required></label></div><button>Solicitar reserva</button><p id="reserva-estado" role="status"></p></form></div></section><section id="ubicacion" class="section"><div class="wrap location"><div class="location-info"><p class="eyebrow">Visitanos</p><h2>Horario y ubicación en Masaya</h2><p>Panadería Corazón de Oro, 75 varas al norte, Masaya.</p><p><strong>Lunes a domingo</strong> · 9:00 a. m. a 8:00 p. m.</p><a class="outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=Los+Leones+Auto+Spa,+Panadería+Corazón+de+Oro,+Masaya,+Nicaragua" target="_blank" rel="noopener">Cómo llegar</a></div><iframe class="location-map" title="Google Maps · Los Leones Auto Spa" loading="lazy" src="https://maps.google.com/maps?q=Los+Leones+Auto+Spa,+Panadería+Corazón+de+Oro,+Masaya,+Nicaragua&amp;z=17&amp;output=embed" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div></section>
 </main>
 <footer class="site-footer"><div class="wrap footer-grid"><div><a class="site-brand" href="./index.html" aria-label="Los Leones Auto Spa, inicio"><img class="brand-mark" src="./logo-transparente.webp" alt="Los Leones Auto Spa" width="96" height="96"></a><p>Autolavado y cafetería en Masaya.</p></div><div><h2>Explorá</h2><a href="#servicios">Servicios</a><a href="#cafeteria">Cafetería</a><a href="#productos">Productos</a><a href="#ubicacion">Cómo llegar</a></div><div><h2>Contacto</h2><p>Panadería Corazón de Oro, 75 varas al norte.</p><a class="wa-contact" href="https://wa.me/50585527734"><img class="wa-icon" src="./assets/whatsapp.svg" alt="" width="20" height="20">+505 8552-7734</a>
 <a href="tel:+50576791267">Teléfono +505 7679-1267</a>
@@ -59,6 +78,6 @@
 <script defer src="./contact.js"></script>
 <script defer src="./catalog.js"></script>
 <script defer src="./demo-store.js"></script>
-<script defer src="./app.js"></script>
+<script defer src="./app.js?v=leones-local-3"></script>
 </html>
 
