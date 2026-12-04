@@ -206,7 +206,8 @@ h3 { letter-spacing: -.012em; }
   .header-contact .wa-cta span { display: none; }
 }
 
-.hero {background-image: linear-gradient(90deg,#08121bef 5%,#08121bd9 45%,#08121b76),url("./assets/vehiculo.jpg");background-position:center,center 61%;background-size:cover;}
+.hero {background-image: linear-gradient(90deg,#08121bef 5%,#08121bd9 45%,#08121b76),url("./portada-auto-spa.webp");
+  background-position: center, right center;background-position:center,center 61%;background-size:cover;}
 .brand-mark {object-fit:contain;}
 .catalog-grid .card img {width:100%;height:clamp(200px,32vw,330px);object-fit:contain;background:#101922;}
 
