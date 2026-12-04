@@ -226,7 +226,7 @@ h3 { letter-spacing: -.012em; }
   filter: none;
 }
 .hero {
-  background-image: linear-gradient(90deg, #0b1723f7 8%, #101c2be6 45%, #42291f66 100%),
+  background-image: linear-gradient(90deg, #0b1723ed 5%, #0b172399 46%, #0b172326 75%, #17151222 100%),
     url("./assets/vehiculo.jpg");
 }
 .hero h1, .cafe-section h2, .anniversary-section h2 {
@@ -285,4 +285,7 @@ h3 { letter-spacing: -.012em; }
   .cafe-layout, .anniversary-layout { grid-template-columns: minmax(0, 1fr); }
   .site-nav .nav-links { justify-content: flex-start; flex-wrap: wrap; gap: 0 1rem; }
   .site-brand .brand-mark { width: 70px; height: 70px; }
+}
+@media (max-width: 700px) {
+  .hero { background-image: linear-gradient(90deg, #0a1522e8, #0a15227a), url('./portada-auto-spa.webp'); background-position: center, 83% center; }
 }
