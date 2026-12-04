@@ -41,24 +41,32 @@ function render(row){
       actions.append(button);
     }
   }
-  if (row.status === 'Confirmada') {
-    const message = 'Hola, ' + row.name + '. Los Leones Auto Spa confirma tu cita de ' + service
-      + ' para el ' + date + ' a las ' + row.time + '. Placa: ' + row.plate
-      + '. Te esperamos en Masaya, 75 varas al norte de la Panadería Corazón de Oro.';
+  if (row.status === 'Pendiente' || row.status === 'Confirmada') {
+    const pending = row.status === 'Pendiente';
+    const opening = pending ? 'Recibimos tu solicitud' : 'Confirmamos tu cita';
+    const closing = pending
+      ? '¿Podés confirmar si te funciona ese horario?'
+      : 'Te esperamos 75 varas al norte de la Panadería Corazón de Oro, Masaya.';
+    const message = 'Hola, ' + row.name + '. Somos Los Leones Auto Spa. ' + opening
+      + ' para ' + service + ' el ' + date + ' a las ' + row.time + '. Placa: '
+      + row.plate + '. ' + closing;
     const preview = node('details', '', 'whatsapp-preview');
-    preview.append(node('summary', 'Ver mensaje de confirmación'), node('p', message));
+    preview.append(node('summary', 'Ver mensaje de WhatsApp'), node('p', message));
     card.append(preview);
-    const copy = node('button', 'Copiar mensaje de prueba', 'outline');
-    copy.onclick = async () => {
-      try {
-        await navigator.clipboard.writeText(message);
-        copy.textContent = 'Mensaje copiado';
-      } catch {
-        preview.open = true;
-      }
-    };
-    actions.append(copy);
 
+    const phone = whatsappNumber(row.phone || '');
+    const whatsapp = node('a', '', 'button wa-cta');
+    whatsapp.href = 'https://wa.me/' + phone + '?text=' + encodeURIComponent(message);
+    whatsapp.target = '_blank';
+    whatsapp.rel = 'noopener noreferrer';
+    const icon = document.createElement('img');
+    icon.src = './assets/whatsapp.svg';
+    icon.alt = '';
+    icon.className = 'wa-icon';
+    whatsapp.append(icon, phone ? 'Abrir WhatsApp' : 'Elegir destinatario en WhatsApp');
+    actions.append(whatsapp);
+  }
+  if (row.status === 'Confirmada') {
     const label = node('label', 'Observaciones del servicio (opcional)');
     const notes = document.createElement('textarea');
     notes.maxLength = 500;
